@@ -1,0 +1,11 @@
+# =========================================================================
+# ArquiTime — dependências de desenvolvimento
+# Inclua também as de produção: pip install -r requirements.txt -r requirements-dev.txt
+# =========================================================================
+
+pytest~=8.3
+pytest-cov~=5.0      # cobertura de testes
+ruff~=0.7            # linter + formatter (PEP8)
+mypy~=1.13           # checagem estática de tipos
+PyInstaller~=6.11    # empacotamento em .exe (Etapa 10)
+Pillow~=11.0         # geração do ícone (scripts/generate_icon.py)

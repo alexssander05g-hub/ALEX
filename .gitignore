@@ -1,0 +1,37 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+env/
+
+# --- Empacotamento (Etapa 10) ---
+packaging/output/
+
+# --- Testes / cobertura ---
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+
+# --- ArquiTime (dados locais, nunca versionar) ---
+logs/*.log
+*.db
+*.sqlite3
+credentials/
+config/settings.json
+
+# --- Segredos do Google (NUNCA versionar) ---
+client_secret*.json
+token*.json
+
+# --- IDEs / SO ---
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini

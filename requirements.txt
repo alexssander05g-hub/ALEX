@@ -1,0 +1,33 @@
+# =========================================================================
+# ArquiTime — dependências de produção
+# Python 3.13 (Windows). Versões fixadas por faixa compatível (~=): pegam
+# correções de patch sem quebrar a API. Ajuste conforme necessário.
+# =========================================================================
+
+# --- Interface gráfica (Qt) ---------------------------------------------
+PySide6~=6.8
+
+# --- Persistência --------------------------------------------------------
+SQLAlchemy~=2.0
+alembic~=1.14
+
+# --- Configuração / validação -------------------------------------------
+pydantic~=2.9
+
+# --- Monitoramento do sistema (Windows) ---------------------------------
+psutil~=6.1
+pywin32~=308 ; sys_platform == "win32"
+watchdog~=5.0
+pynput~=1.7          # fallback opcional de atividade (não é o principal)
+
+# --- Agendamento (backups, sincronização) -------------------------------
+APScheduler~=3.10
+
+# --- Integração Google (Sheets / Drive) ---------------------------------
+google-api-python-client~=2.150
+google-auth~=2.35
+google-auth-oauthlib~=1.2
+
+# --- Relatórios ----------------------------------------------------------
+openpyxl~=3.1        # Excel
+reportlab~=4.2       # PDF
